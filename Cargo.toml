@@ -1,0 +1,3 @@
+[workspace]
+resolver = "3"
+members = ["deserx", "deserx-quick-xml", "test-suite"]

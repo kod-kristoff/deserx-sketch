@@ -1,0 +1,8 @@
+[package]
+name = "deserx-quick-xml"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+deserx = { version = "0.1.0", path = "../deserx" }
+quick-xml = "0.38.4"
